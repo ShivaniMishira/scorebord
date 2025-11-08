@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div> 
+        <h1 id="lead">who will win?</h1>
+      </div>
+      <div class="bord">
+        <div class="teamA">
+          <h1>Home</h1>
+          <div class="card">
+            <p id="score-A">0</p>
+          </div>
+          <div class="buttons">
+            <button class="btn" id="btnA1" onclick="teamA1()">+1</button>
+            <button class="btn" id="btnA2" onclick="teamA2()">+2</button>
+            <button class="btn" id="btnA3" onclick="teamA3()">+3</button>
+          </div>
+        </div>
+
+        <div class="teamB">
+          <h1>Guest</h1>
+          <div class="card">
+            <p id="score-B">0</p>
+          </div>
+          <div class="buttons">
+            <button class="btn" id="btnB1" onclick="teamB1()">+1</button>
+            <button class="btn" id="btnB2" onclick="teamB2()">+2</button>
+            <button class="btn" id="btnB3" onclick="teamB3()">+3</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="func">
+        <button class="reset" onclick="reset()">Reset</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
